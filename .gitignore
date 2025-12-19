@@ -1,0 +1,21 @@
+# 가상환경
+venv/
+.env/
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# 벡터 DB / 실행 결과물
+data/vector/
+*.faiss
+*.npy
+
+# OS / IDE
+.vscode/
+.DS_Store
+
+# 기타
+dist/
+build/
