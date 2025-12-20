@@ -5,7 +5,7 @@ from pathlib import Path
 from sentence_transformers import SentenceTransformer
 
 
-VECTOR_DIR = Path("data/vector")
+VECTOR_DIR = Path("../data/vector")
 INDEX_PATH = VECTOR_DIR / "info_disclosure.faiss"
 META_PATH = VECTOR_DIR / "metadata.npy"
 

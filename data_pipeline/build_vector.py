@@ -6,7 +6,7 @@ from pathlib import Path
 
 
 def main():
-    # 1. 모델 로딩
+    # 1. 임베딩 모델 로딩
     model = SentenceTransformer("snunlp/KR-SBERT-V40K-klueNLI-augSTS")
 
     # 2. 조항 데이터 로드
